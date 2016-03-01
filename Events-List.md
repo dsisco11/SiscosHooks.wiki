@@ -5,14 +5,14 @@ All of these events are under the `SiscosHooks.HOOK_ID enum`.
   
 ### VacPak_Think  
 Called at the beginning of the VakPak's update function.  
-**Class**: `WeaponVacuum`  
-**Args**: N/A  
+_Class_: `WeaponVacuum`  
+_Args_: N/A  
 ***
   
 ### PreEntitySpawn  
 Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.  
-**Class**: DirectedActorSpawner  
-**Args**: `int num, Randoms rand`  
+_Class_: DirectedActorSpawner  
+_Args_: `int num, Randoms rand`  
 ***
   
 ### EntitySpawner_Init  
