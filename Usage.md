@@ -27,7 +27,7 @@ Modifying any of the objects in this list will change the event's arguments to m
 Because they are in object form it is important to know argument types the event function received.  
 You can find a list of events and their arguments on the relevant wiki page.  
   
-**Returning values from an event callback**
+**Returning values from an event callback**  
 Please note that if you are just wanting to modify an events argument values then you don't need to return anything but _null_ from your callback. The callback return values serve a different purpose.  
 All of your functions that get fired by events return an instance of `Sisco_Return` OR _Null_.  
 Returning _Null_ lets the system know you want nothing to change.  
