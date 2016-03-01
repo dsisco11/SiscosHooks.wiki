@@ -11,7 +11,7 @@ To use the hooking library you need to add a reference to it's assembly in Slime
 **To setup an event hook**  
 `SiscoHook.register(this, HOOK_ID, callback);`  
   
-**But what does this all mean?**  
+**How registering for an event works**  
 When you register for an event you are giving the library a _registrar_, _event id_, and _callback_.  
 A registrar is an object to tag the event under, each registered event is put into a list of other registered events for a registrar. This is so later you can call `SiscoHook.unregister_all(this);` and clear up all of the events you registered.  
   
