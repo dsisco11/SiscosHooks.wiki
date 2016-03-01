@@ -15,7 +15,7 @@ To use the hooking library you need to add a reference to it's assembly in Slime
 When you register for an event you are giving the library a _registrar_, _event id_, and _callback_.  
 A registrar is an object to tag the event under, each registered event is put into a list of other registered events for a registrar. This is so later you can call `SiscoHook.unregister_all(this);` and clear up all of the events you registered.  
   
-**Every event callback takes the same kind of callback**  
+**Every event fires the same kind of callback**  
 An event callback function is defined as such: `public Sisco_Return my_callback(ref object sender, ref object[] args)`  
 In reality weather the callback is public or private doesn't matter though.  
   
