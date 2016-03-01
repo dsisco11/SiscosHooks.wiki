@@ -37,8 +37,7 @@ If TRUE then the calling **function**, eg: weapon.update(), will return early wi
 should we stop calling other event handlers in the list? (Like saying ok my think did a thing and I don't want any other plugin to cancel it out so stop going through the list and firing everyone else's callback for this event now.)  
   
 **`object return_value`**  
-A value to return from the calling function (make sure it's the correct Type or you might crash the game).  
-Allows you to impersonate the function that triggered this event and force it to return a value you choose.  
+Allows you to impersonate the function that triggered this event and force it to return a value you choose. (make sure it's the correct Type or you might crash the game)  
 _Note_: If you set a return value then you MUST also set `has_custom_return = true` for it to take effect.  
 
 **`bool has_custom_return`**  
