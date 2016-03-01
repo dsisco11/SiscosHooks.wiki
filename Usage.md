@@ -23,6 +23,5 @@ Because they are in object form it is important to know argument types the event
 You can find a list of events and their arguments on the relevant wiki page.  
   
   
-  
-
+Example projects can be found in the examples folder <a href="https://github.com/dsisco11/SiscosHooks/tree/master/Examples">here</a>.
   
