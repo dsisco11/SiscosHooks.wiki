@@ -17,6 +17,6 @@ Event callbacks receive two arguments.
 - The second argument is a reference to all of the arguments the calling function received, but in object form.  
 Modifying any of the objects in this list will change the event's arguments to match.  
   
-Because they are in object form it is important to know what kind of arguments the event function received.  
-You can find a list of events and their arguments on the wiki page for events.  
-
+Because they are in object form it is important to know argument types the event function received.  
+You can find a list of events and their arguments on the relevant wiki page.  
+  
