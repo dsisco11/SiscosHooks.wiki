@@ -13,9 +13,11 @@ An event callback function is defined as such: `public Sisco_Return my_callback(
 In reality weather the callback is public or private doesn't matter though.  
   
 Event callbacks receive two arguments.  
-The first, _sender_, is a reference to the calling functions `this` instance. So it could be an instance of PlayerState or any other class within SlimeRancher.  
+- The first, _sender_, is a reference to the calling functions `this` instance. So it could be an instance of PlayerState or any other class within SlimeRancher.  
+  
 The second argument is a reference to all of the arguments the calling function received, but in object form.  
 Modifying any of the objects in this list will change the event's arguments to match.  
+  
 Because they are in object form it is important to know what kind of arguments the event function received.  
 You can find a list of events and their arguments on the wiki page for events.  
 
