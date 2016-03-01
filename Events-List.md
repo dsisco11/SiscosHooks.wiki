@@ -3,7 +3,8 @@ Here you can find a list of all the events offered by the library and informatio
 All of these events are under the `SiscosHooks.HOOK_ID enum`.  
   
   
-### VacPak_Think
+### VacPak_Think  
+***
 Called at the beginning of the VakPak's update function.  
 **Class**: `WeaponVacuum`  
 **Args**: N/A  
