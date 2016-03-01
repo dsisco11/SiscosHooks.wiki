@@ -25,7 +25,7 @@ Beginning of the economy's initialization. Modify the senders `baseValueMap` var
 ***
   
 ### Player_ApplyUpgrade  
-Fires whenever we need to alter the stats on something because the player is spawning, you can ALMOST use this to create custom upgrades.  
+Fires whenever we need to alter the stats on something because the player is spawning.  
 **Class**: `PlayerState`  
 **Args**: `UpgradeFlag upgrade`  
 ***
