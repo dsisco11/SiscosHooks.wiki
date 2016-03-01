@@ -5,7 +5,7 @@ All of these events are under the `SiscosHooks.HOOK_ID enum`.
   
 ### VacPak_Think
 Called at the beginning of the VakPak's update function.  
-**Class**: WeaponVacuum  
+**Class**: `WeaponVacuum`  
 **Args**: N/A  
   
   
@@ -17,13 +17,13 @@ Called _BEFORE_ the entity spawner starts looping to spawn `num` entitys.
   
 ### EntitySpawner_Init  
 You can change the default spawn ratios here. Look at `((DirectedActorSpawner)sender).cell` which is an instance of the `CellDirector` class.  
-**Class**: DirectedActorSpawner  
+**Class**: `DirectedActorSpawner`  
 **Args**: N/A  
   
   
 ### EconomyInit  
 Beginning of the economy's initialization. Modify the senders `baseValueMap` var to change item base values.  
-**Class**: EconomyDirector  
+**Class**: `EconomyDirector`  
 **Args**: N/A  
   
   
