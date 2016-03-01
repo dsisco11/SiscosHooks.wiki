@@ -41,7 +41,7 @@ Returns a `boolean` value indicating weather or not the player is able to buy an
 Fires whenever the player takes damage, but before the damage is subtracted from the players health, make the sender return true to kill the player.  
 **Class**: `PlayerState`  
 **Args**: `int damage`  
-**Returns**: `bool kill_player`  
+**Returns**: `bool is_player_dead_now`  
 ***
   
 ### Player_LoseEnergy  
