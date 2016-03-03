@@ -76,13 +76,26 @@ Called to perform capture logic on an entity, an entity is 'captured' when sucke
 ???  
 **Class**: `CellDirector`  
 ***
+  
 
 ### Get_Available_Saves  
 Returns a list of available save files, for the LoadGame screen on the main menu.  
 **Returns**: `List<string> save_files` _A list of available save files_.  
 ***
+  
 
 ### Get_Save_Directory  
 You can change the directory save files are saved & loaded from with this.  
 **Returns**: `string save_file_path`
 ***
+  
+
+### On_Save_Game  
+Fires right before the game writes the save file.  
+***  
+  
+### On_Load_Game  
+Fires right before the game loads a save file.  
+**Args**: `string fileName`  
+***  
+  
