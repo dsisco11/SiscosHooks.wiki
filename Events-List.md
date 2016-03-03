@@ -78,7 +78,7 @@ Called to perform capture logic on an entity, an entity is 'captured' when sucke
 ***
 
 ### Get_Available_Saves  
-Returns a list of available save files, for the LoadGame screen on the main menu.
+Returns a list of available save files, for the LoadGame screen on the main menu.  
 **Returns**: `List<string> save_files` _A list of available save files_.  
 ***
 
