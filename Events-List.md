@@ -90,11 +90,11 @@ You can change the directory save files are saved & loaded from with this.
 ***
   
 
-### On_Save_Game  
+### Pre_Save_Game  
 Fires right before the game writes the save file.  
 ***  
   
-### On_Load_Game  
+### Pre_Load_Game  
 Fires right before the game loads a save file.  
 **Args**: `string fileName`  
 ***  
