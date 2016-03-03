@@ -85,7 +85,7 @@ Returns a list of available save files, for the LoadGame screen on the main menu
   
 
 ### Get_Save_Directory  
-You can change the directory save files are saved & loaded from with this.  
+You can change where the game saves & loads world files from with this.  
 **Returns**: `string save_file_path`
 ***
   
